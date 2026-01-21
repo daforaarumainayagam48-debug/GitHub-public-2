@@ -1,0 +1,70 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #03203e;
+    text-align: center;
+}
+
+#nom-entreprise {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 40px 0 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.image-principale {
+    width: 90%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+.section {
+    background: #cce5ff;
+    margin: 30px auto;
+    padding: 30px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 15px;
+}
+
+.section h2 {
+    color: #03203e;
+    margin-bottom: 15px;
+    font-size: 28px;
+    text-transform: uppercase;
+}
+
+.section p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #000000;
+}
+
+.projet {
+    border-left: 5px solid #cce5ff;
+}
+
+.equipe {
+    border-right: 5px solid #cce5ff;
+}
+
+.lien-services {
+    display: inline-block;
+    margin: 40px 0;
+    padding: 15px 30px;
+    background-color: #cce5ff;
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: transform 0.2s, background-color 0.2s;
+}
